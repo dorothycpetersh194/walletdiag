@@ -11,3 +11,8 @@ Go helpers for diagnosing the wallet errors Windows users hit most often:
 `walletdiag.Explain(code)` turns a bare code into a summary plus a short list of checks to run before reinstalling anything.
 
 Background field notes: https://wallet-field-notes.hashnode.dev/
+
+
+---
+
+**Crypto Daily | Wallet Fix Notes** — Telegram channel: real wallet failure stories and fixes. Join: https://t.me/cryptodaily55
