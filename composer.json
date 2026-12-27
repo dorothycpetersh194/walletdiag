@@ -9,7 +9,7 @@
     },
     "autoload": {
         "psr-4": {
-            "Dorothycpetersh194\\WalletDiag\\": "src/"
+            "Dorothycpetersh194\\WalletDiag\\": ""
         }
     },
     "authors": [
