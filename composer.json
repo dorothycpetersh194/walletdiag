@@ -1,0 +1,21 @@
+{
+    "name": "dorothycpetersh194/wallet-diag",
+    "description": "Plain-language explanations and fix recipes for common wallet-state errors: nonce too high, balance stuck at zero, sync frozen, 0x80070005.",
+    "type": "library",
+    "keywords": ["wallet", "ethereum", "metamask", "nonce", "troubleshooting", "diagnostics"],
+    "license": "MIT",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Dorothycpetersh194\\WalletDiag\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "dorothycpetersh194",
+            "email": "dorothycpetersh194@atomicmail.io"
+        }
+    ]
+}
