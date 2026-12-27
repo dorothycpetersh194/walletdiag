@@ -16,3 +16,4 @@ Background field notes: https://wallet-field-notes.hashnode.dev/
 ---
 
 **Crypto Daily | Wallet Fix Notes** — Telegram channel: real wallet failure stories and fixes. Join: https://t.me/cryptodaily55
+ · live web preview (no app needed): https://t.me/s/cryptodaily55
